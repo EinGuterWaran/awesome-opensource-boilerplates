@@ -123,6 +123,7 @@ Production-ready, open source templates for building software-as-a-service appli
 ### Go
 
 - [go-rest-template](https://github.com/antoniopaya22/go-rest-template) - Go REST API starter with chi, an OpenAPI 3.1 contract with request validation, JWT auth with refresh rotation, PostgreSQL or SQLite, Prometheus metrics and an init tool that removes unused features.
+- [go-zero-admin](https://github.com/yh-zero/go-zero-admin) - Full-stack admin starter built with go-zero and React, with department-level permissions and optional database isolation for each tenant.
 
 ## Mobile Development
 
