@@ -82,6 +82,7 @@ Production-ready, open source templates for building software-as-a-service appli
 - [PageZERO](https://pagezero.dev) - Cloudflare-native React/TanStack Start SaaS starter.
 - [Hikari](https://github.com/coremvp/Hikari) - Next.js starter with Supabase authentication and Stripe subscription billing for individual-account apps.
 - [React Starter Kit](https://github.com/kriasoft/react-starter-kit) - Full-stack React 19, tRPC, and Drizzle monorepo on Cloudflare Workers with Better Auth organizations, Stripe billing, and an Astro marketing site.
+- [SaaSLaunchpad](https://github.com/Excelorithm/SaaSLaunchpad) - Next.js, PostgreSQL and Drizzle starter with Stripe Checkout and Customer Portal, NextAuth.js social login, team roles, push notifications and a blog with comment moderation.
 
 ## Browser Extensions
 
